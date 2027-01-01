@@ -205,6 +205,8 @@ window.Locales=(function(){
     ['POSADAS CALLE','MMC','','','propio','MISIONES'],
     ['MORENO 1','MCM','','','propio','BUENOS AIRES'],
     ['ITUZAINGO','MIVP','','','propio','BUENOS AIRES'],
+    ['Jujuy Vía Pública','FMBJU','FMBJU','115','franquicia','JUJUY'],
+    ['Salta Gimnasia y Tiro','FMSCL','FMSCL','116','franquicia','SALTA'],
   ];
   function clavear(n,ss,idg){ if(idg)return idg; if(ss)return ss;
     return n.toUpperCase().replace(/[^A-Z0-9]+/g,'_').replace(/^_+|_+$/g,''); }
